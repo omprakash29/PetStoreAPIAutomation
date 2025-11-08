@@ -1,0 +1,17 @@
+2025-11-08 23:15:25 [main] INFO  api.test.UserTest - Creating User
+2025-11-08 23:15:28 [main] INFO  api.test.UserTest - User Created
+2025-11-08 23:15:28 [main] INFO  api.test.UserTest - Getting User
+2025-11-08 23:15:30 [main] INFO  api.test.UserTest - User info is displayed
+2025-11-08 23:15:32 [main] INFO  api.test.UserTest - User Updated
+2025-11-08 23:15:33 [main] INFO  api.test.UserTest - User Deleted
+2025-11-08 23:18:40 [main] INFO  api.test.UserTest - Creating User
+2025-11-08 23:18:42 [main] INFO  api.test.UserTest - User Created
+2025-11-08 23:18:42 [main] INFO  api.test.UserTest - Getting User
+2025-11-08 23:18:44 [main] INFO  api.test.UserTest - User info is displayed
+2025-11-08 23:18:45 [main] INFO  api.test.UserTest - User Updated
+2025-11-08 23:18:47 [main] INFO  api.test.UserTest - User Deleted
+2025-11-08 23:22:33 [main] INFO  api.test.UserTest - Creating User
+2025-11-08 23:22:36 [main] INFO  api.test.UserTest - User Created
+2025-11-08 23:22:36 [main] INFO  api.test.UserTest - Getting User
+2025-11-08 23:22:38 [main] INFO  api.test.UserTest - User info is displayed
+2025-11-08 23:22:40 [main] INFO  api.test.UserTest - User Updated

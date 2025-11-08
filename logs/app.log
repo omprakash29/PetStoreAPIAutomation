@@ -1,0 +1,5 @@
+2025-11-08 23:38:55 [main] INFO  api.test.UserTest - Creating User
+2025-11-08 23:38:58 [main] INFO  api.test.UserTest - User Created
+2025-11-08 23:38:58 [main] INFO  api.test.UserTest - Getting User
+2025-11-08 23:39:00 [main] INFO  api.test.UserTest - User info is displayed
+2025-11-08 23:39:01 [main] INFO  api.test.UserTest - User Updated
